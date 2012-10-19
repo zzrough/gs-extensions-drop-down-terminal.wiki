@@ -1,0 +1,1 @@
+Welcome to the gs-extensions-drop-down-terminal wiki!
