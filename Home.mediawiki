@@ -1,0 +1,5 @@
+Welcome to the gs-extensions-drop-down-terminal wiki!
+
+= Changes the font =
+Drop Down Terminal uses the system monofont as font.<br />
+To change it, run <tt>gnome-tweak-tool</tt> &rarr; Fonts
