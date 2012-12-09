@@ -1,3 +1,4 @@
+
 = Changing the font =
 For the moment, Drop Down Terminal uses the system monofont as font. To change it, use <tt>gnome-tweak-tool</tt> &rarr; Fonts
 
