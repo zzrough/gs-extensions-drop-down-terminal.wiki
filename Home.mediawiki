@@ -1,5 +1,8 @@
-Welcome to the gs-extensions-drop-down-terminal wiki!
+= Changing the font =
+For the moment, Drop Down Terminal uses the system monofont as font. To change it, use <tt>gnome-tweak-tool</tt> &rarr; Fonts
 
-= Changes the font =
-Drop Down Terminal uses the system monofont as font.<br />
-To change it, run <tt>gnome-tweak-tool</tt> &rarr; Fonts
+= Using screen =
+If you want to use screen as a custom command, visgean shared his .screenrc configuration on extensions.gnome.org:<br/>
+<tt>hardstatus alwayslastline "%{gk}[%{G}%H%{g}][%=%{wk}%?%-Lw%?%{R}[%{W}%n*%t%?(%u)%?%{R}]%{w}%?%+Lw%?%?%=%{g}][%{B}%d.%m %{G}%c%{g}]"</tt>
+
+I tested it and it looks great! Thanks to him.
