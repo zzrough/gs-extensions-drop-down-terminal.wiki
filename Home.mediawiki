@@ -1,10 +1,20 @@
 This is the home of Drop Down Terminal wiki.
 
 = Changing the font =
-For the moment, Drop Down Terminal uses the system monofont as font. To change it, use <tt>gnome-tweak-tool</tt> &rarr; Fonts
+For the moment, Drop Down Terminal uses the system monofont as font. To change it, use:
+ gnome-tweak-tool → Fonts
+
+= Changing the animation speed =
+There is no UI for these settings yet, but if you enable animations, you can set the opening / closing animation times in milliseconds using:
+
+ cd ~/.local/share/gnome-shell/extensions/drop-down-terminal@gs-extensions.zzrough.org
+ gsettings --schemadir . set org.zzrough.gs-extensions.drop-down-terminal opening-animation-time 250
+ gsettings --schemadir . set org.zzrough.gs-extensions.drop-down-terminal closing-animation-time 250
+
+If a value is set to 0 there is no animation.
 
 = Using screen =
-If you want to use screen as a custom command, visgean shared his .screenrc configuration on extensions.gnome.org:<br/>
-<tt>hardstatus alwayslastline "%{gk}[%{G}%H%{g}][%=%{wk}%?%-Lw%?%{R}[%{W}%n*%t%?(%u)%?%{R}]%{w}%?%+Lw%?%?%=%{g}][%{B}%d.%m %{G}%c%{g}]"</tt>
+If you want to use screen as a custom command, visgean shared his .screenrc configuration on extensions.gnome.org:
+ hardstatus alwayslastline "%{gk}[%{G}%H%{g}][%=%{wk}%?%-Lw%?%{R}[%{W}%n*%t%?(%u)%?%{R}]%{w}%?%+Lw%?%?%=%{g}][%{B}%d.%m %{G}%c%{g}]"
 
 I tested it and it looks great! Thanks to him.
