@@ -13,7 +13,7 @@ There is no UI for these settings yet, but if you enable animations, you can set
 If a value is set to 0 there is no animation.
 
 ## Using screen
-If you want to use screen as a custom command, visgean shared his .screenrc configuration on extensions.gnome.org:
+If you want to use screen as a custom command, @visgean shared his .screenrc configuration on extensions.gnome.org:
 
     hardstatus alwayslastline "%{gk}[%{G}%H%{g}][%=%{wk}%?%-Lw%?%{R}[%{W}%n*%t%?(%u)%?%{R}]%{w}%?%+Lw%?%?%=%{g}][%{B}%d.%m %{G}%c%{g}]"
 
