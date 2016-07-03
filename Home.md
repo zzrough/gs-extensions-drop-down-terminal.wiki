@@ -19,6 +19,12 @@ If you want to use screen as a custom command, @visgean shared his .screenrc con
 
 I tested it and it looks great! Thanks to him.
 
+## CLI (Command-line interface)
+
+@romgrk shared interesting gists:
+* https://gist.github.com/romgrk/0ba7a864a4e6c76eefd3 (bash CLI with many settings)
+* https://gist.github.com/romgrk/f0c0eec5a46d0e8f53cc (zsh with a couple of settings)
+
 # FAQ
 ## Terminal opens slowly after some time
 This might comes from drivers. @ronjouch gives us his experience with upgrading from NVIDIA binary drivers from 304.125 to 331.113: [See his comment about that](https://github.com/zzrough/gs-extensions-drop-down-terminal/issues/90#issuecomment-68272358)
